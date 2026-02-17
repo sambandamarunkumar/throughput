@@ -47,16 +47,16 @@ Provides a reference model for industry and research, offering adaptive shard ma
 
 ### Experimental Results (Summary)
 
-  | Nodes | Static Placement Hops | Locality aware placement hops | Improvment (%)|
-  |-------|-----------------------| ------------------------------| --------------|
-  | 3     |  3.2                  | 1.7                           | 47            |
-  | 5     |  4.0                  | 2.0                           | 50            |
-  | 7     |  4.8                  | 2.3                           | 52            |
-  | 9     |  5.6                  | 2.6                           | 54            |
-  | 11    |  6.3                  | 2.9                           | 54            |
+  | Nodes | Baseline Sharding TPS | Adaptive Sharding TPS | Improvment (%)|
+  |-------|-----------------------| ----------------------| --------------|
+  | 3     |  1400                 | 1950                  | 39.3          |
+  | 5     |  1800                 | 2600                  | 44.4          |
+  | 7     |  2200                 | 3250                  | 47.7          |
+  | 9     |  2550                 | 3800                  | 49.0          |
+  | 11    |  2900                 | 4350                  | 50.0          |
 
 ### Citation
-Data Locality Optimization for Low Latency Distributed Systems
+Dynamic Sharding Strategies for Distributed Transactional Systems
 * Arunkumar Sambandam
 * ***********************************International Journal of Leading Research Publication 
 * ISSN E-ISSN: *****************************2582-8010
