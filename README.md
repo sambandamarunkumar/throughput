@@ -3,11 +3,11 @@
 
 ### Paper Information
 - **Author(s):** Arunkumar Sambandam
-- **Published In:** *********************************************International Journal of Leading Research Publication (IJLRP)
-- **Publication Date:** ******Aug 2021
-- **ISSN:** E-ISSN: **********2582-8010
+- **Published In:** International Journal of Innovative Research and Creative Technology(IJIRCT)
+- **Publication Date:** Nov 12, 2023
+- **ISSN:** E-ISSN: 2454-5988 
 - **DOI:**
-- **Impact Factor:** *******9.56
+- **Impact Factor:** *******9.142
 
 ### Abstract
 This paper addresses the problem of throughput degradation in distributed transactional systems caused by static sharding strategies. Conventional sharding scatters related data across multiple shards, forcing transactions to span nodes and increasing coordination, communication, and synchronization overhead. As concurrency grows, cross‑shard interactions become frequent, leading to longer execution paths, resource contention, and declining throughput. Adding more nodes does not yield proportional performance gains because communication overhead dominates execution time. These limitations highlight the need for adaptive sharding strategies that enhance data locality, minimize inter‑shard communication, and sustain high transaction rates in large‑scale environments.
@@ -58,14 +58,14 @@ Provides a reference model for industry and research, offering adaptive shard ma
 ### Citation
 Dynamic Sharding Strategies for Distributed Transactional Systems
 * Arunkumar Sambandam
-* ***********************************International Journal of Leading Research Publication 
-* ISSN E-ISSN: *****************************2582-8010
+* International Journal of Innovative Research and Creative Technology(IJIRCT)
+* ISSN E-ISSN: E-ISSN: 2454-5988
 * License \
 This research is shared for a academic and research purposes. For commercial use, please contact the author.\
 **Resources** \
-https://www.ijlrp.com*****************/ \
+[https://www.ijlrp.com*****************/ ](https://www.ijirct.org/viewPaper.php?paperId=2602006)\
 **Author Contact** \
-**LinkedIn**: https://www.linkedin.com/**** | **Email**: arunkumar.sambandam@yahoo.com
+**LinkedIn**: linkedin.com/in/arunkumar-sambandam-9b769b6 | **Email**: arunkumar.sambandam@yahoo.com
 
 
 
